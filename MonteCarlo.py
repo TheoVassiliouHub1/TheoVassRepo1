@@ -1,3 +1,5 @@
+# Portions of this project are based on code from PyQuant Youtube: 2020/001 Oct-Dec/2020-11-24 Value at Risk (VaR) Explained!.ipynb
+
 import numpy as np
 import datetime as dt
 import matplotlib.pyplot as plt
